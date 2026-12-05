@@ -1,3 +1,17 @@
+# Build output
 target/
-.DS_Store
+
+# Puzzle inputs (Advent of Code asks people not to publish them)
 input.txt
+
+# macOS and editor files
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Local secrets, such as an Advent of Code session cookie
+.env
+.env.*

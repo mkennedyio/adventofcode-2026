@@ -3,19 +3,19 @@
 version = 4
 
 [[package]]
-name = "dec01_puzzle1"
+name = "dec01-puzzle1"
 version = "0.1.0"
 
 [[package]]
-name = "dec01_puzzle2"
+name = "dec01-puzzle2"
 version = "0.1.0"
 
 [[package]]
-name = "dec02_puzzle1"
+name = "dec02-puzzle1"
 version = "0.1.0"
 
 [[package]]
-name = "dec02_puzzle2"
+name = "dec02-puzzle2"
 version = "0.1.0"
 
 [[package]]
@@ -64,4 +64,36 @@ version = "0.1.0"
 
 [[package]]
 name = "dec08-puzzle2"
+version = "0.1.0"
+
+[[package]]
+name = "dec09-puzzle1"
+version = "0.1.0"
+
+[[package]]
+name = "dec09-puzzle2"
+version = "0.1.0"
+
+[[package]]
+name = "dec10-puzzle1"
+version = "0.1.0"
+
+[[package]]
+name = "dec10-puzzle2"
+version = "0.1.0"
+
+[[package]]
+name = "dec11-puzzle1"
+version = "0.1.0"
+
+[[package]]
+name = "dec11-puzzle2"
+version = "0.1.0"
+
+[[package]]
+name = "dec12-puzzle1"
+version = "0.1.0"
+
+[[package]]
+name = "dec12-puzzle2"
 version = "0.1.0"

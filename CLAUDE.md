@@ -4,9 +4,13 @@ Rust solutions, one crate per puzzle, in a single Cargo workspace (`members = ["
 
 ## Layout
 
-- `decNN/puzzle1`, `decNN/puzzle2`: each has `Cargo.toml` (package `decNN-puzzleN`, edition 2024, no dependencies) and `src/main.rs`.
+- `aoc26/`: library plus the single `aoc26` binary. Run `aoc26 -d <day> -p <puzzle> [-i input.txt]` (`-i` defaults to `input.txt`).
+  - `src/days/dayNN.rs`: one module per day with `part1` and `part2` (take the input text, return the answer text) and that day's tests. `src/days/mod.rs` dispatches by day and puzzle.
+  - `src/util/`: shared helpers (`grid` parsing/BFS/neighbours, `fraction`, `colors`, `parse`, `hash`). Reuse these before writing new ones.
+  - `src/cli.rs` parses arguments, `src/lib.rs` has `run(day, puzzle, input)`.
+  - To add a day: write `dayNN.rs`, add `pub mod dayNN;` and a line in `solver()` in `days/mod.rs`.
+- `decNN/puzzle1`, `decNN/puzzle2`: the original standalone crates, kept for reference (`aoc26` reproduces their output on every real input). Each has `Cargo.toml` (package `decNN-puzzleN`, edition 2024, no dependencies) and `src/main.rs`; they take an optional input path and default to `input.txt`, so run them from the puzzle folder.
 - `input.txt` is gitignored (AoC asks people not to publish inputs). Michael usually drops it in `decNN/`; copy it into the puzzle folder.
-- Programs take an optional input path and default to `input.txt`, so run them from the puzzle folder.
 
 ## Status (as of 2026-12-12)
 
